@@ -1,0 +1,138 @@
+body {
+    background-color: #101010;
+    color: #1485d6;           
+    font-family: Arial, 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;  /* Largura máxima do conteúdo */
+    margin: 20px auto; /* Centraliza o container na página */
+    padding: 25px;
+    background-color: #252525; /* Fundo do "cartão" de conteúdo */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Sombra sutil */
+}
+
+header h1 {
+    text-align: center; 
+    border-bottom: none; 
+}
+
+nav ul {
+    list-style-type: none; 
+    padding: 0;
+    margin: 0;
+    background-color: #333;
+    display: flex;          
+    justify-content: center; 
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none; 
+    transition: background-color 0.3s ease;
+}
+
+/* Efeito :hover (ao passar o mouse) */
+nav li a:hover {
+    background-color: #555;
+    color: #61dafb; /* Cor de destaque */
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #61dafb; 
+    border-bottom: 2px solid #444;
+    padding-bottom: 5px;
+    margin-top: 0; 
+}
+
+p {
+    font-size: 1.1em;
+    color: #ccc; 
+}
+
+.galeria-badges {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;       /* Espaçamento automático entre os badges */
+    margin-top: 15px;
+    align-items: center; /* Alinha verticalmente */
+}
+
+.galeria-badges img {
+    height: 30px; /* Define uma altura padrão */
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #f0f0f0; 
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background-color: #333;
+    color: #f0f0f0; 
+    font-size: 1em;
+    box-sizing: border-box; 
+}
+
+/* Placeholder (texto cinza dentro do campo) */
+form input::placeholder,
+form textarea::placeholder {
+    color: #888;
+}
+
+form textarea {
+    min-height: 150px;
+    resize: vertical; /* Permite redimensionar só na vertical */
+}
+
+form button[type="submit"] {
+    background-color: #61dafb; 
+    color: #1a1a1a;          
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.2s ease;
+}
+
+form button[type="submit"]:hover {
+    transform: scale(1.03); /* Efeito sutil de crescimento */
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    color: #888; 
+    font-size: 0.9em;
+}
+
+.container footer {
+    border-top: none; /* Remove a borda duplicada, se ele estiver dentro */
+}
